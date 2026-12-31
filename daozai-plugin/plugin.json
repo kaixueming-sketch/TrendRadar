@@ -1,0 +1,76 @@
+{
+  "id": "kaishawn.trendradar-briefing",
+  "name": "AI 财经简报",
+  "titleAccent": "简报",
+  "author": "kaishawn",
+  "version": "1.0.2",
+  "api": 1,
+  "runtime": "js",
+  "entry": "main.js",
+  "cover": "cover.png",
+  "owner": "status",
+  "capabilities": [
+    "status.page",
+    "status.canvas",
+    "action",
+    "storage",
+    "island.pinned",
+    "settings",
+    "timer"
+  ],
+  "dataVersion": 1,
+  "permissions": {
+    "source.read": "https"
+  },
+  "network": {
+    "hosts": [
+      "kaishawn983.github.io"
+    ],
+    "sources": [
+      {
+        "key": "briefing",
+        "url": "https://kaishawn983.github.io/TrendRadar/briefing.json"
+      }
+    ],
+    "minRefreshSeconds": 300
+  },
+  "attribution": {
+    "label": "TrendRadar · DeepSeek AI 简报",
+    "url": "https://kaishawn983.github.io/TrendRadar/"
+  },
+  "settings": [
+    {
+      "key": "default_tab",
+      "label": "默认板块",
+      "type": "choice",
+      "default": "core",
+      "choices": [
+        { "value": "core", "label": "核心态势" },
+        { "value": "search", "label": "X 与专题" },
+        { "value": "strategy", "label": "策略与信号" }
+      ]
+    },
+    {
+      "key": "pin_headline",
+      "label": "在岛上常驻显示最新摘要",
+      "type": "switch",
+      "default": "true"
+    }
+  ],
+  "refreshSeconds": 1800,
+  "statusLayout": {
+    "components": [
+      { "type": "canvas" }
+    ],
+    "style": {
+      "accent": "#3B82F6",
+      "density": "comfortable",
+      "surface": "card",
+      "emphasis": "normal"
+    }
+  },
+  "navigationIcon": {
+    "path": "M12 2 L14.4 9.6 L22 12 L14.4 14.4 L12 22 L9.6 14.4 L2 12 L9.6 9.6 Z",
+    "background": "#3B82F6"
+  }
+}
